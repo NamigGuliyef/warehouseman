@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /profil
+Disallow: /giris
+Disallow: /qeydiyyat
 
 Sitemap: https://warehouseman.az/sitemap.xml

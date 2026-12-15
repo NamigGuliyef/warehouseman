@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 160" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Sənaye Qızılı-Kəhrəba Metalik Qradiyent -->
+    <linearGradient id="indGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0A8" />
+      <stop offset="45%" stop-color="#F5B82E" />
+      <stop offset="100%" stop-color="#B87608" />
+    </linearGradient>
+
+    <!-- Tünd Polad / Obsidiyan Qradiyent -->
+    <linearGradient id="indSteel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#332C22" />
+      <stop offset="100%" stop-color="#14110C" />
+    </linearGradient>
+
+    <!-- Xrom Hidravlika Qradiyenti -->
+    <linearGradient id="indChrome" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4D4D8" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#9CA3AF" />
+    </linearGradient>
+
+    <!-- Kəskin Kölgə Filtri -->
+    <filter id="indShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#000000" flood-opacity="0.78" />
+    </filter>
+
+    <style>
+      
+
+      .wm-solid-w {
+        font-family: 'Oswald', 'Barlow Condensed', 'Franklin Gothic Medium', 'Arial Narrow', sans-serif;
+        font-weight: 700;
+        font-size: 88px;
+        letter-spacing: 1.4px;
+        fill: url(#indGold);
+        stroke: #120E09;
+        stroke-width: 3.4px;
+        paint-order: stroke fill;
+        filter: url(#indShadow);
+      }
+      .wm-char {
+        font-family: 'Oswald', 'Barlow Condensed', 'Franklin Gothic Medium', 'Arial Narrow', sans-serif;
+        font-weight: 700;
+        font-size: 84px;
+        letter-spacing: 1.4px;
+        fill: #FFFFFF;
+        stroke: #120E09;
+        stroke-width: 3.5px;
+        paint-order: stroke fill;
+        filter: url(#indShadow);
+        opacity: 0;
+      }
+      .wm-char-gold {
+        fill: url(#indGold);
+      }
+
+      /* İrəli gedəndə (W->N) açılır, geri qayıdanda (N->W) ardıcıl bağlanır */
+      .c1  { animation: rev1  7s infinite ease-in-out; }
+      .c2  { animation: rev2  7s infinite ease-in-out; }
+      .c3  { animation: rev3  7s infinite ease-in-out; }
+      .c4  { animation: rev4  7s infinite ease-in-out; }
+      .c5  { animation: rev5  7s infinite ease-in-out; }
+      .c6  { animation: rev6  7s infinite ease-in-out; }
+      .c7  { animation: rev7  7s infinite ease-in-out; }
+      .c8  { animation: rev8  7s infinite ease-in-out; }
+      .c9  { animation: rev9  7s infinite ease-in-out; }
+      .c10 { animation: rev10 7s infinite ease-in-out; }
+      .c11 { animation: rev11 7s infinite ease-in-out; }
+
+      @keyframes rev1  { 0%, 4%  { opacity: 0; transform: translateY(-12px); } 8%,  93% { opacity: 1; transform: translateY(0); } 95%, 100% { opacity: 0; transform: translateY(-12px); } }
+      @keyframes rev2  { 0%, 9%  { opacity: 0; transform: translateY(-12px); } 13%, 91.5% { opacity: 1; transform: translateY(0); } 93.5%, 100% { opacity: 0; transform: translateY(-12px); } }
+      @keyframes rev3  { 0%, 14% { opacity: 0; transform: translateY(-12px); } 18%, 90% { opacity: 1; transform: translateY(0); } 92%, 100% { opacity: 0; transform: translateY(-12px); } }
+      @keyframes rev4  { 0%, 19% { opacity: 0; transform: translateY(-12px); } 23%, 88.5% { opacity: 1; transform: translateY(0); } 90.5%, 100% { opacity: 0; transform: translateY(-12px); } }
+      @keyframes rev5  { 0%, 24% { opacity: 0; transform: translateY(-12px); } 28%, 87% { opacity: 1; transform: translateY(0); } 89%, 100% { opacity: 0; transform: translateY(-12px); } }
+      @keyframes rev6  { 0%, 29% { opacity: 0; transform: translateY(-12px); } 33%, 85.5% { opacity: 1; transform: translateY(0); } 87.5%, 100% { opacity: 0; transform: translateY(-12px); } }
+      @keyframes rev7  { 0%, 34% { opacity: 0; transform: translateY(-12px); } 38%, 84% { opacity: 1; transform: translateY(0); } 86%, 100% { opacity: 0; transform: translateY(-12px); } }
+      @keyframes rev8  { 0%, 39% { opacity: 0; transform: translateY(-12px); } 43%, 82.5% { opacity: 1; transform: translateY(0); } 84.5%, 100% { opacity: 0; transform: translateY(-12px); } }
+      @keyframes rev9  { 0%, 44% { opacity: 0; transform: translateY(-12px); } 48%, 81% { opacity: 1; transform: translateY(0); } 83%, 100% { opacity: 0; transform: translateY(-12px); } }
+      @keyframes rev10 { 0%, 49% { opacity: 0; transform: translateY(-12px); } 53%, 79.5% { opacity: 1; transform: translateY(0); } 81.5%, 100% { opacity: 0; transform: translateY(-12px); } }
+      @keyframes rev11 { 0%, 54% { opacity: 0; transform: translateY(-12px); } 58%, 78% { opacity: 1; transform: translateY(0); } 80%, 100% { opacity: 0; transform: translateY(-12px); } }
+
+      .forklift-chassis {
+        animation: driveIndustrialSync 7s infinite ease-in-out;
+      }
+      .fork-carriage {
+        animation: hydraulicLift 0.5s infinite alternate ease-in-out;
+      }
+      @keyframes driveIndustrialSync {
+        0%, 2%   { transform: translateX(92px); }
+        58%, 77% { transform: translateX(834px); }
+        96%, 100%{ transform: translateX(92px); }
+      }
+      @keyframes hydraulicLift {
+        0% { transform: translateY(2px); }
+        100% { transform: translateY(-11px); }
+      }
+    </style>
+  </defs>
+
+  <!-- Sənaye Zəmin Xətti -->
+  <line x1="18" y1="132" x2="972" y2="132" stroke="#F5B82E" stroke-width="2.2" stroke-opacity="0.75" />
+  <line x1="18" y1="137" x2="972" y2="137" stroke="#F5B82E" stroke-width="1" stroke-dasharray="3 12" stroke-opacity="0.5" />
+
+  <!-- Sabit "W" Hərfi (88px Ciddi Korporativ Şrift) -->
+  <text x="18" y="118" class="wm-solid-w">W</text>
+
+  <!-- Ciddi Mühəndislik Şrifti ilə Hərf-Hərf WAREHOUSEMAN (84px) -->
+  <text x="108" y="118" class="wm-char c1">A</text>
+  <text x="170" y="118" class="wm-char c2">R</text>
+  <text x="232" y="118" class="wm-char c3">E</text>
+  <text x="292" y="118" class="wm-char c4">H</text>
+  <text x="358" y="118" class="wm-char c5">O</text>
+  <text x="424" y="118" class="wm-char c6">U</text>
+  <text x="488" y="118" class="wm-char c7">S</text>
+  <text x="548" y="118" class="wm-char c8">E</text>
+  <text x="608" y="118" class="wm-char wm-char-gold c9">M</text>
+  <text x="688" y="118" class="wm-char wm-char-gold c10">A</text>
+  <text x="752" y="118" class="wm-char wm-char-gold c11">N</text>
+
+  <!-- ORİJİNAL SƏNAYE FORKLİFTİ -->
+  <g class="forklift-chassis" filter="url(#indShadow)">
+    <g transform="translate(0, 30)">
+      <!-- 1. Arxa Əks-Çəki Bloku -->
+      <path d="M6 56 C6 46, 14 42, 24 42 H36 V84 H10 C6 84, 6 78, 6 72 Z" fill="url(#indSteel)" stroke="#F5B82E" stroke-width="1.8" />
+      <line x1="11" y1="52" x2="22" y2="52" stroke="#F5B82E" stroke-width="1.5" stroke-opacity="0.6" />
+      <line x1="11" y1="57" x2="22" y2="57" stroke="#F5B82E" stroke-width="1.5" stroke-opacity="0.6" />
+      <line x1="11" y1="62" x2="22" y2="62" stroke="#F5B82E" stroke-width="1.5" stroke-opacity="0.6" />
+
+      <!-- 2. Əsas Metal Şassi -->
+      <path d="M24 42 H58 L76 54 L82 68 V84 H24 V42 Z" fill="url(#indGold)" stroke="#120E09" stroke-width="2" />
+      <polygon points="30,68 78,68 75,76 30,76" fill="#14110C" />
+      <line x1="34" y1="72" x2="56" y2="72" stroke="#F5B82E" stroke-width="2" stroke-dasharray="4 3" />
+
+      <!-- 3. ROPS Qoruyucu Kabin Qəfəsi -->
+      <path d="M20 42 L26 10 H62 L74 52" fill="none" stroke="url(#indSteel)" stroke-width="5" stroke-linejoin="round" />
+      <path d="M20 42 L26 10 H62 L74 52" fill="none" stroke="#F5B82E" stroke-width="1.8" stroke-linejoin="round" />
+      <line x1="25" y1="10" x2="64" y2="10" stroke="#F5B82E" stroke-width="3.5" />
+      <rect x="28" y="4" width="7" height="5" rx="1.5" fill="#FFBE2E" stroke="#120E09" stroke-width="1" />
+
+      <!-- 4. Operator / Mühəndis Silueti -->
+      <path d="M30 42 L28 28 H34 L36 42 Z" fill="#14110C" stroke="#F5B82E" stroke-width="1" />
+      <path d="M35 42 L37 26 C38 23, 44 23, 46 27 L52 36 L47 42 Z" fill="#1E1A14" stroke="#F5B82E" stroke-width="1.2" />
+      <line x1="38" y1="31" x2="46" y2="31" stroke="#FFBE2E" stroke-width="2" />
+      <line x1="37" y1="36" x2="46" y2="36" stroke="#FFBE2E" stroke-width="2" />
+      <path d="M44 29 L55 32 L61 28" fill="none" stroke="#FFF0A8" stroke-width="2.5" stroke-linecap="round" />
+      <line x1="63" y1="32" x2="57" y2="48" stroke="#14110C" stroke-width="3" />
+      <ellipse cx="61" cy="30" rx="5" ry="2" transform="rotate(-25 61 30)" fill="#14110C" stroke="#F5B82E" stroke-width="1.2" />
+      <circle cx="43" cy="19" r="4.5" fill="#FDE68A" />
+      <path d="M37 18 C37 13, 48 13, 49 18 L52 19 H36 Z" fill="url(#indGold)" stroke="#120E09" stroke-width="1.2" />
+
+      <!-- 5. Qoşa Hidravlik Mast -->
+      <line x1="72" y1="62" x2="86" y2="56" stroke="url(#indChrome)" stroke-width="3" />
+      <rect x="83" y="2" width="4.5" height="84" rx="1" fill="url(#indSteel)" stroke="#F5B82E" stroke-width="1.2" />
+      <rect x="89" y="6" width="3.5" height="80" rx="1" fill="url(#indChrome)" stroke="#120E09" stroke-width="1" />
+      <rect x="82" y="16" width="12" height="3.5" fill="#14110C" />
+      <rect x="82" y="44" width="12" height="3.5" fill="#14110C" />
+      <rect x="82" y="72" width="12" height="3.5" fill="#14110C" />
+
+      <!-- 6. Hərəkətli Karetka, Polad Çəngəl və Avro-Palet Yükü -->
+      <g class="fork-carriage">
+        <rect x="93" y="34" width="4" height="34" fill="url(#indSteel)" stroke="#F5B82E" stroke-width="1.2" />
+        <path d="M96 48 H100 V66 H134 L138 68.5 H96 V48 Z" fill="url(#indGold)" stroke="#120E09" stroke-width="1.5" />
+        <rect x="102" y="61" width="30" height="4.5" fill="#B87608" stroke="#120E09" stroke-width="1.2" />
+        <rect x="104" y="62" width="4" height="2.5" fill="#14110C" />
+        <rect x="115" y="62" width="4" height="2.5" fill="#14110C" />
+        <rect x="126" y="62" width="4" height="2.5" fill="#14110C" />
+        <rect x="103" y="38" width="28" height="23" rx="2" fill="url(#indGold)" stroke="#120E09" stroke-width="1.8" />
+        <line x1="103" y1="49" x2="131" y2="49" stroke="#120E09" stroke-width="1.2" stroke-opacity="0.5" />
+        <rect x="108" y="42" width="10" height="5" fill="#14110C" />
+        <line x1="110" y1="43" x2="110" y2="46" stroke="#FFF0A8" stroke-width="1" />
+        <line x1="113" y1="43" x2="113" y2="46" stroke="#FFF0A8" stroke-width="1.5" />
+        <line x1="116" y1="43" x2="116" y2="46" stroke="#FFF0A8" stroke-width="1" />
+      </g>
+
+      <!-- 7. Ağır Sənaye Şinləri -->
+      <g transform="translate(20, 86)">
+        <circle cx="0" cy="0" r="11" fill="#120E09" stroke="#332C22" stroke-width="2" />
+        <circle cx="0" cy="0" r="8" fill="none" stroke="#F5B82E" stroke-width="1.5" stroke-dasharray="3 2" />
+        <circle cx="0" cy="0" r="5" fill="url(#indGold)" stroke="#120E09" stroke-width="1.2" />
+        <circle cx="0" cy="0" r="2" fill="#120E09" />
+      </g>
+      <g transform="translate(66, 84)">
+        <circle cx="0" cy="0" r="13.5" fill="#120E09" stroke="#332C22" stroke-width="2.2" />
+        <circle cx="0" cy="0" r="10.5" fill="none" stroke="#F5B82E" stroke-width="1.5" stroke-dasharray="4 2.5" />
+        <circle cx="0" cy="0" r="6.5" fill="url(#indGold)" stroke="#120E09" stroke-width="1.5" />
+        <circle cx="0" cy="0" r="2.5" fill="#120E09" />
+      </g>
+    </g>
+  </g>
+</svg>
