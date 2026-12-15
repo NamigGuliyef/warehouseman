@@ -158,8 +158,8 @@ export const AwwwardsFooter: React.FC<AwwwardsFooterProps> = () => {
             { label: "Elan yarat", path: "/elan-yarat", code: "04" },
             { label: "Testlər", path: "/testler", code: "05" },
             { label: "Bloqlar", path: "/bloqlar", code: "06" },
-            { label: "Haqqımızda", path: "/haqqimizda", code: "07" },
-            { label: "Əlaqə", path: "/elaqe", code: "08" },
+            { label: "Excel Terminalı", path: "/excel-terminali", code: "07" },
+            { label: "Haqqımızda", path: "/haqqimizda", code: "08" },
           ].map((item) => (
             <motion.button
               key={item.path}
