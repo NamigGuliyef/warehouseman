@@ -1,4 +1,4 @@
-import { BadRequestException, Injectable } from '@nestjs/common';
+import { BadRequestException, Injectable, NotFoundException } from '@nestjs/common';
 import * as fs from 'fs';
 import * as path from 'path';
 import sharp = require('sharp');
@@ -93,6 +93,18 @@ export class UploadsService {
       fileName,
       originalName: file.originalname,
     };
+  }
+
+  /** CV faylları açıq verilmir, yalnız admin endpoint-i bu yoldan oxuyur. */
+  getCvFilePath(fileName: string) {
+    if (!/^\d+-\d+\.[a-z0-9]+$/.test(fileName)) {
+      throw new NotFoundException('CV faylı tapılmadı');
+    }
+    const fullPath = path.join(this.privateUploadsDir, 'cvs', fileName);
+    if (!fs.existsSync(fullPath)) {
+      throw new NotFoundException('CV faylı tapılmadı');
+    }
+    return fullPath;
   }
 
   async saveCourseLessonFile(file: Express.Multer.File) {

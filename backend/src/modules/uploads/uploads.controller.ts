@@ -1,7 +1,10 @@
 import {
   Controller,
+  Get,
+  Param,
   Post,
   Query,
+  Res,
   UploadedFile,
   UseInterceptors,
 } from '@nestjs/common';
@@ -14,6 +17,7 @@ import {
   ApiQuery,
   ApiTags,
 } from '@nestjs/swagger';
+import type { Response } from 'express';
 import { memoryStorage } from 'multer';
 import { Public } from '../../common/decorators/public.decorator';
 import { Roles } from '../../common/decorators/roles.decorator';
@@ -115,5 +119,15 @@ export class UploadsController {
   )
   uploadCvFile(@UploadedFile() file: Express.Multer.File) {
     return this.uploadsService.saveRawFile(file, 'cvs');
+  }
+
+  @ApiBearerAuth()
+  @Roles(Role.ADMIN)
+  @Get('cvs/:fileName')
+  @ApiOperation({ summary: 'Müraciətə əlavə olunmuş CV faylını endir (Admin)' })
+  downloadCvFile(@Param('fileName') fileName: string, @Res() res: Response) {
+    const fullPath = this.uploadsService.getCvFilePath(fileName);
+    res.setHeader('Cache-Control', 'private, no-store');
+    res.download(fullPath, fileName);
   }
 }
